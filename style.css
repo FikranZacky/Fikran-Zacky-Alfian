@@ -1,0 +1,151 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #f3e7d3, #ffffff);
+  padding: 40px 0;
+}
+
+.container {
+  max-width: 950px;
+  margin: auto;
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* HEADER */
+.header {
+  background: linear-gradient(135deg, #c58b59, #9c5b2c);
+  color: #fff;
+  padding: 35px 40px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.header img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid rgba(255, 255, 255, 0.8);
+}
+
+.header h1 {
+  font-size: 32px;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  font-size: 15px;
+  color: #eee;
+}
+
+/* CONTENT */
+.content {
+  padding: 35px 40px;
+}
+
+h2 {
+  color: #9c5b2c;
+  font-size: 20px;
+  margin-bottom: 15px;
+  margin-top: 35px;
+  position: relative;
+}
+
+h2::after {
+  content: "";
+  width: 60px;
+  height: 3px;
+  background: #c58b59;
+  display: block;
+  margin-top: 6px;
+  border-radius: 2px;
+}
+
+p {
+  color: #444;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+/* INFO GRID */
+.info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.info div {
+  background: #f8f8f8;
+  padding: 12px 15px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th {
+  background: #c58b59;
+  color: white;
+  padding: 12px;
+}
+
+td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+/* LIST */
+ul,
+ol {
+  margin-left: 20px;
+  margin-top: 10px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+/* LINK */
+a {
+  color: #9c5b2c;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #f4f4f4;
+  color: #777;
+  font-size: 14px;
+  margin-top: 40px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    text-align: center;
+  }
+}
